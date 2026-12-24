@@ -205,18 +205,19 @@ class DatabaseFoundationTest extends TestCase
     public function test_synthetic_development_seeder_is_idempotent(): void
     {
         $this->seed();
-        $this->seed(SyntheticDevelopmentSeeder::class);
+        $this->seed();
 
+        $this->assertDatabaseHas('users', ['email' => 'admin@tihani.local']);
         $this->assertDatabaseHas('categories', ['name' => 'Perabot Kelas']);
         $this->assertDatabaseHas('units', ['name' => 'Pcs']);
         $this->assertDatabaseHas('cost_components', ['name' => 'Ongkos Kirim', 'type' => CostComponent::TYPE_PROCUREMENT]);
         $this->assertDatabaseHas('products', ['code' => 'PRD-0001']);
+        $this->assertSame(1, DB::table('users')->count());
         $this->assertSame(5, DB::table('categories')->count());
         $this->assertSame(6, DB::table('units')->count());
         $this->assertSame(6, DB::table('cost_components')->count());
         $this->assertSame(12, DB::table('products')->count());
         $this->assertSame(10, DB::table('calculations')->count());
         $this->assertSame(10, DB::table('calculation_taxes')->count());
-        $this->assertSame(0, DB::table('users')->count());
     }
 }

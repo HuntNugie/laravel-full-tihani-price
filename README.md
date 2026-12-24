@@ -138,18 +138,18 @@ public/
    ```bash
    php artisan migrate
    ```
-6. **(Opsional — Khusus Development Lokal) Seed data awal:**
+6. **Seed akun Admin & data awal aplikasi:**
    ```bash
    php artisan db:seed
    ```
-   *(Mengisi data referensi kategori, satuan, komponen biaya, produk, serta perhitungan aktif lengkap dengan simulasi PPN D07. Tidak membuat akun Admin atau menyimpan password polos.)*
+   *(Mengisi akun Admin melalui `AdminUserSeeder` — dapat dikustomisasi lewat `ADMIN_NAME`, `ADMIN_EMAIL`, `ADMIN_PASSWORD` di `.env` — serta data kategori, satuan, komponen biaya, produk, dan 10 perhitungan aktif lengkap dengan simulasi PPN D07.)*
 7. **(Bila ada data perhitungan lama tanpa simulasi PPN) Jalankan backfill non-destruktif:**
    ```bash
    php artisan tihani:backfill-tax-estimation --dry-run
    php artisan tihani:backfill-tax-estimation
    ```
    *(Mengisi simulasi PPN dari Harga Jual Dasar tersimpan secara idempoten tanpa mengubah HPP, keuntungan, atau Harga Jual Dasar historis.)*
-8. **Buat akun Admin pertama secara aman:**
+8. **(Opsional) Membuat akun Admin tambahan secara interaktif:**
    ```bash
    php artisan tihani:create-admin
    ```
