@@ -68,7 +68,7 @@ class TihaniDataSeeder extends Seeder
                 );
             }
 
-            // 4. Master Produk (12 produk: 9 sudah dihitung, 3 belum dihitung)
+            // 4. Master Produk (12 produk: 10 sudah dihitung, 2 belum dihitung)
             $productsData = [
                 ['code' => 'PRD-0001', 'name' => 'Meja Siswa Kayu Jati', 'category' => 'Perabot Kelas', 'unit' => 'Unit'],
                 ['code' => 'PRD-0002', 'name' => 'Kursi Siswa Rangka Besi', 'category' => 'Perabot Kelas', 'unit' => 'Unit'],
@@ -96,7 +96,7 @@ class TihaniDataSeeder extends Seeder
                 );
             }
 
-            // 5. Perhitungan Aktif & Rincian Biaya untuk 9 Produk
+            // 5. Perhitungan Aktif & Rincian Biaya untuk 10 Produk
             $calculationsData = [
                 [
                     'code' => 'PRD-0001',
@@ -210,6 +210,17 @@ class TihaniDataSeeder extends Seeder
                         ['component' => 'Biaya Parkir & Bongkar Muat', 'amount' => '220000.00', 'notes' => 'Penempatan ke ruang TU lantai 2'],
                         ['component' => 'Transportasi Operasional', 'amount' => '160000.00', 'notes' => 'Koordinasi lapangan'],
                         ['component' => 'Biaya Administrasi', 'amount' => '100000.00', 'notes' => 'Dokumen serah terima'],
+                    ],
+                ],
+                [
+                    'code' => 'PRD-0010',
+                    'quantity' => '100.00',
+                    'unit_cost' => '5000.00',
+                    'profit_margin_percent' => '10.0000',
+                    'notes' => null,
+                    'details' => [
+                        ['component' => 'Biaya Parkir & Bongkar Muat', 'amount' => '2000.00', 'notes' => null],
+                        ['component' => 'Transportasi Operasional', 'amount' => '6000.00', 'notes' => null],
                     ],
                 ],
             ];
