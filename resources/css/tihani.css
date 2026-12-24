@@ -1,0 +1,1221 @@
+/* ==========================================================================
+   TIHANI PRICE — Financial Workspace Design System
+   Palette: Navy (#142B4F), Mustard (#D6A329), White (#FFFFFF)
+   ========================================================================== */
+
+:root {
+    --tp-navy: #142B4F;
+    --tp-navy-dark: #0E1F3A;
+    --tp-navy-soft: #1E3B68;
+    --tp-mustard: #D6A329;
+    --tp-mustard-hover: #C2911F;
+    --tp-mustard-soft: rgba(214, 163, 41, 0.14);
+    --tp-white: #FFFFFF;
+    --tp-surface: #FFFFFF;
+    --tp-surface-subtle: #F8FAFC;
+    --tp-border: #E2E8F0;
+    --tp-border-strong: #CBD5E1;
+    --tp-text: #142B4F;
+    --tp-text-secondary: #334866;
+    --tp-text-muted: #5A6B82;
+    --tp-danger: #B91C1C;
+    --tp-danger-soft: #FEF2F2;
+    --tp-success: #166534;
+    --tp-success-soft: #F0FDF4;
+    --tp-info-soft: #F1F5F9;
+
+    --tp-font-sans: "Plus Jakarta Sans", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    --tp-font-editorial: Georgia, "Times New Roman", "Liberation Serif", serif;
+
+    --tp-header-height-desktop: 68px;
+    --tp-header-height-mobile: 58px;
+    --tp-bottom-nav-height: 68px;
+
+    /* Bootstrap 5 theme alignment */
+    --bs-primary: #142B4F;
+    --bs-primary-rgb: 20, 43, 79;
+    --bs-body-color: #142B4F;
+    --bs-body-bg: #FFFFFF;
+    --bs-border-color: #E2E8F0;
+    --bs-font-sans-serif: var(--tp-font-sans);
+}
+
+html,
+body {
+    font-family: var(--tp-font-sans);
+    background-color: var(--tp-white);
+    color: var(--tp-text);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* ==========================================================================
+   Typography & Editorial Numerals
+   ========================================================================== */
+
+.tp-page-title {
+    font-size: clamp(1.5rem, 2.2vw, 1.9rem);
+    font-weight: 800;
+    color: var(--tp-navy);
+    letter-spacing: -0.02em;
+    margin: 0;
+}
+
+.tp-section-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--tp-navy);
+    letter-spacing: -0.01em;
+    margin: 0;
+}
+
+.tp-kpi-number {
+    font-family: var(--tp-font-editorial);
+    font-weight: 700;
+    color: var(--tp-navy);
+    letter-spacing: -0.02em;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.1;
+}
+
+.tp-num {
+    font-variant-numeric: tabular-nums;
+}
+
+.tp-divider {
+    border: 0;
+    border-top: 1px solid var(--tp-border);
+    margin: 1.75rem 0;
+    opacity: 1;
+}
+
+@media (min-width: 992px) {
+    .border-lg-start {
+        border-left: 1px solid var(--tp-border) !important;
+    }
+}
+
+/* ==========================================================================
+   Buttons & Inputs
+   ========================================================================== */
+
+.tp-btn-mustard {
+    background-color: var(--tp-mustard);
+    border: 1px solid var(--tp-mustard);
+    color: var(--tp-navy);
+    font-weight: 700;
+    border-radius: 0.5rem;
+    padding: 0.575rem 1.15rem;
+    transition: background-color 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.tp-btn-mustard:hover,
+.tp-btn-mustard:focus-visible {
+    background-color: var(--tp-mustard-hover);
+    border-color: var(--tp-mustard-hover);
+    color: var(--tp-navy-dark);
+}
+
+.tp-btn-mustard:focus-visible {
+    box-shadow: 0 0 0 0.22rem rgba(214, 163, 41, 0.35);
+}
+
+.tp-btn-navy {
+    background-color: var(--tp-navy);
+    border: 1px solid var(--tp-navy);
+    color: var(--tp-white);
+    font-weight: 600;
+    border-radius: 0.5rem;
+    padding: 0.575rem 1.15rem;
+}
+
+.tp-btn-navy:hover,
+.tp-btn-navy:focus-visible {
+    background-color: var(--tp-navy-dark);
+    border-color: var(--tp-navy-dark);
+    color: var(--tp-white);
+}
+
+.tp-btn-outline-navy {
+    background-color: var(--tp-white);
+    border: 1px solid var(--tp-border-strong);
+    color: var(--tp-navy);
+    font-weight: 600;
+    border-radius: 0.5rem;
+    padding: 0.55rem 1.05rem;
+}
+
+.tp-btn-outline-navy:hover,
+.tp-btn-outline-navy:focus-visible {
+    background-color: var(--tp-surface-subtle);
+    border-color: var(--tp-navy);
+    color: var(--tp-navy);
+}
+
+.form-control,
+.form-select {
+    border-color: var(--tp-border-strong);
+    border-radius: 0.5rem;
+    color: var(--tp-navy);
+    padding-top: 0.625rem;
+    padding-bottom: 0.625rem;
+    padding-left: 0.875rem;
+}
+
+.form-control {
+    padding-right: 0.875rem;
+}
+
+.form-select {
+    padding-right: 2.25rem;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--tp-navy);
+    box-shadow: 0 0 0 0.2rem rgba(20, 43, 79, 0.14);
+}
+
+.form-label {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--tp-navy);
+    margin-bottom: 0.375rem;
+}
+
+/* ==========================================================================
+   Financial Workspace — Desktop Horizontal Header (No Sidebar)
+   ========================================================================== */
+
+.tp-header-desktop {
+    position: sticky;
+    top: 0;
+    z-index: 1030;
+    background-color: var(--tp-white);
+    border-bottom: 1px solid var(--tp-border);
+    height: var(--tp-header-height-desktop);
+}
+
+.tp-header-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    height: 100%;
+    padding: 0 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+}
+
+.tp-brand-link {
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+.tp-brand-logo-compact {
+    height: 30px;
+    width: auto;
+    display: block;
+}
+
+.tp-nav-desktop {
+    display: flex;
+    align-items: stretch;
+    height: 100%;
+    gap: 0.35rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.tp-nav-item {
+    display: flex;
+    align-items: stretch;
+    position: relative;
+}
+
+.tp-nav-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0 0.95rem;
+    color: var(--tp-text-secondary);
+    text-decoration: none;
+    font-size: 0.94rem;
+    font-weight: 500;
+    background: transparent;
+    border: 0;
+    border-bottom: 3px solid transparent;
+    transition: color 0.15s ease, border-color 0.15s ease;
+    cursor: pointer;
+}
+
+.tp-nav-link:hover,
+.tp-nav-link:focus-visible {
+    color: var(--tp-navy);
+    outline: none;
+}
+
+.tp-nav-link:focus-visible {
+    box-shadow: inset 0 0 0 2px rgba(214, 163, 41, 0.45);
+}
+
+.tp-nav-link.is-active {
+    color: var(--tp-navy);
+    font-weight: 700;
+    border-bottom-color: var(--tp-mustard);
+}
+
+.tp-dropdown-menu {
+    border: 1px solid var(--tp-border);
+    border-radius: 0.625rem;
+    padding: 0.4rem;
+    min-width: 220px;
+    box-shadow: 0 10px 28px rgba(20, 43, 79, 0.08);
+    margin-top: 0.35rem !important;
+}
+
+.tp-dropdown-item {
+    border-radius: 0.425rem;
+    padding: 0.55rem 0.8rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--tp-navy);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.tp-dropdown-item:hover,
+.tp-dropdown-item:focus {
+    background-color: var(--tp-surface-subtle);
+    color: var(--tp-navy);
+}
+
+.tp-dropdown-item.is-active {
+    background-color: var(--tp-mustard-soft);
+    color: var(--tp-navy);
+    font-weight: 700;
+}
+
+/* Admin Avatar Button */
+.tp-avatar-btn {
+    width: 38px;
+    height: 38px;
+    border-radius: 999px;
+    background-color: var(--tp-navy);
+    color: var(--tp-white);
+    border: 2px solid transparent;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.tp-avatar-btn:hover,
+.tp-avatar-btn:focus-visible {
+    background-color: var(--tp-navy-soft);
+    border-color: var(--tp-mustard);
+    outline: none;
+}
+
+/* ==========================================================================
+   Financial Workspace — Mobile Compact Header & Fixed Bottom Navigation
+   ========================================================================== */
+
+.tp-header-mobile {
+    position: sticky;
+    top: 0;
+    z-index: 1030;
+    background-color: var(--tp-white);
+    border-bottom: 1px solid var(--tp-border);
+    height: var(--tp-header-height-mobile);
+    padding: 0 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.tp-bottom-nav {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1035;
+    background-color: var(--tp-white);
+    border-top: 1px solid var(--tp-border);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+    box-shadow: 0 -4px 16px rgba(20, 43, 79, 0.05);
+}
+
+.tp-bottom-nav-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.tp-bottom-nav-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.25rem;
+    min-height: 62px;
+    width: 100%;
+    padding: 0.5rem 0.25rem 0.45rem;
+    text-decoration: none;
+    background: transparent;
+    border: 0;
+    color: var(--tp-text-muted);
+    font-size: 0.72rem;
+    font-weight: 500;
+    position: relative;
+    cursor: pointer;
+}
+
+.tp-bottom-nav-btn svg {
+    width: 21px;
+    height: 21px;
+    flex-shrink: 0;
+}
+
+.tp-bottom-nav-btn.is-active {
+    color: var(--tp-navy);
+    font-weight: 700;
+}
+
+.tp-bottom-nav-btn.is-active svg {
+    color: var(--tp-mustard);
+}
+
+.tp-bottom-nav-btn.is-active::after {
+    content: "";
+    position: absolute;
+    bottom: 4px;
+    width: 44px;
+    height: 3px;
+    border-radius: 999px;
+    background-color: var(--tp-mustard);
+}
+
+/* Mobile Master Data Bottom Sheet (Bootstrap Offcanvas Bottom) */
+.tp-master-sheet {
+    border-top-left-radius: 1.125rem;
+    border-top-right-radius: 1.125rem;
+    border-top: 1px solid var(--tp-border);
+    height: auto !important;
+    max-height: 75vh;
+    padding-bottom: env(safe-area-inset-bottom, 0.75rem);
+}
+
+.tp-sheet-handle {
+    width: 40px;
+    height: 4px;
+    border-radius: 999px;
+    background-color: var(--tp-border-strong);
+    margin: 0.65rem auto 0.25rem;
+}
+
+.tp-sheet-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 50px;
+    padding: 0.75rem 1rem;
+    border-radius: 0.625rem;
+    text-decoration: none;
+    color: var(--tp-navy);
+    font-weight: 600;
+    font-size: 0.95rem;
+    border: 1px solid transparent;
+    transition: background-color 0.15s ease;
+}
+
+.tp-sheet-link:hover,
+.tp-sheet-link:focus-visible {
+    background-color: var(--tp-surface-subtle);
+    color: var(--tp-navy);
+}
+
+.tp-sheet-link.is-active {
+    background-color: var(--tp-mustard-soft);
+    border-color: rgba(214, 163, 41, 0.45);
+}
+
+/* ==========================================================================
+   Main Open Canvas & Ledger Components
+   ========================================================================== */
+
+.tp-main-canvas {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem 3rem;
+}
+
+@media (max-width: 991.98px) {
+    .tp-main-canvas {
+        padding: 1.35rem 1rem calc(var(--tp-bottom-nav-height) + env(safe-area-inset-bottom, 0px) + 1.5rem);
+    }
+}
+
+.tp-ledger-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 0;
+}
+
+.tp-ledger-table th {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--tp-text-muted);
+    padding: 0.75rem 0.75rem;
+    border-bottom: 1px solid var(--tp-border);
+    white-space: nowrap;
+}
+
+.tp-ledger-table td {
+    padding: 0.9rem 0.75rem;
+    border-bottom: 1px solid var(--tp-border);
+    font-size: 0.92rem;
+    color: var(--tp-navy);
+    vertical-align: middle;
+}
+
+.tp-ledger-table-compact th,
+.tp-ledger-table-compact td {
+    padding: 0.8rem 0.5rem;
+    font-size: 0.86rem;
+}
+
+.tp-ledger-table-report th,
+.tp-ledger-table-report td {
+    padding: 0.65rem 0.35rem;
+    font-size: 0.78rem;
+}
+
+.tp-ledger-table-report th {
+    white-space: normal;
+    line-height: 1.25;
+}
+
+.tp-empty-state {
+    border: 1px dashed var(--tp-border-strong);
+    border-radius: 0.75rem;
+    padding: 2.5rem 1.5rem;
+    text-align: center;
+    background-color: var(--tp-surface-subtle);
+}
+
+.tp-status-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.25rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    white-space: nowrap;
+    background-color: var(--tp-info-soft);
+    color: var(--tp-text-secondary);
+}
+
+.tp-status-pill-mustard {
+    background-color: var(--tp-mustard-soft);
+    color: var(--tp-navy);
+}
+
+.tp-alert {
+    border-radius: 0.625rem;
+    padding: 0.85rem 1rem;
+    font-size: 0.9rem;
+    border: 1px solid var(--tp-border);
+}
+
+.tp-alert-success {
+    background-color: var(--tp-success-soft);
+    border-color: rgba(22, 101, 52, 0.25);
+    color: var(--tp-success);
+}
+
+.tp-alert-danger {
+    background-color: var(--tp-danger-soft);
+    border-color: rgba(185, 28, 28, 0.25);
+    color: var(--tp-danger);
+}
+
+/* Master Data Open Canvas Toolbar, Mobile Ledger & Pagination */
+.tp-filter-bar {
+    padding-bottom: 1.15rem;
+    margin-bottom: 0.75rem;
+    border-bottom: 1px solid var(--tp-border);
+}
+
+.tp-ledger-mobile-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.tp-ledger-mobile-item {
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--tp-border);
+}
+
+.tp-ledger-mobile-item:first-child {
+    padding-top: 0.35rem;
+}
+
+.tp-form-canvas {
+    max-width: 640px;
+}
+
+.tp-action-link {
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 0.32rem 0.65rem;
+    border-radius: 0.425rem;
+}
+
+.tp-badge-procurement {
+    background-color: rgba(20, 43, 79, 0.09);
+    color: var(--tp-navy);
+}
+
+.tp-badge-operational {
+    background-color: var(--tp-mustard-soft);
+    color: var(--tp-navy);
+}
+
+.pagination {
+    --bs-pagination-color: var(--tp-navy);
+    --bs-pagination-border-color: var(--tp-border);
+    --bs-pagination-hover-color: var(--tp-navy);
+    --bs-pagination-hover-bg: var(--tp-surface-subtle);
+    --bs-pagination-hover-border-color: var(--tp-border-strong);
+    --bs-pagination-active-color: var(--tp-white);
+    --bs-pagination-active-bg: var(--tp-navy);
+    --bs-pagination-active-border-color: var(--tp-navy);
+    --bs-pagination-focus-box-shadow: 0 0 0 0.2rem rgba(20, 43, 79, 0.16);
+    margin-bottom: 0;
+}
+
+/* ==========================================================================
+   Perhitungan (HPP & Pricing) — Open Canvas Form, Dynamic Rows & Summary
+   ========================================================================== */
+
+.tp-calc-section {
+    padding-bottom: 1.5rem;
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid var(--tp-border);
+}
+
+.tp-calc-section:last-of-type {
+    border-bottom: 0;
+    margin-bottom: 0.5rem;
+}
+
+.tp-calc-step-label {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--tp-mustard-hover);
+    margin-bottom: 0.2rem;
+}
+
+.tp-product-readonly-strip {
+    background-color: var(--tp-surface-subtle);
+    border: 1px solid var(--tp-border);
+    border-radius: 0.625rem;
+    padding: 0.9rem 1rem;
+}
+
+.tp-cost-row {
+    padding: 0.85rem 0;
+    border-bottom: 1px solid var(--tp-border);
+}
+
+.tp-cost-row:first-child {
+    padding-top: 0.25rem;
+}
+
+.tp-calc-summary {
+    background-color: var(--tp-surface-subtle);
+    border: 1px solid var(--tp-border);
+    border-radius: 0.75rem;
+    padding: 1.35rem 1.25rem;
+}
+
+@media (min-width: 992px) {
+    .tp-calc-summary-sticky {
+        position: sticky;
+        top: calc(var(--tp-header-height-desktop) + 1.25rem);
+    }
+}
+
+.tp-summary-line {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.45rem 0;
+    font-size: 0.9rem;
+}
+
+.tp-summary-line-divider {
+    border-top: 1px solid var(--tp-border);
+    margin-top: 0.4rem;
+    padding-top: 0.7rem;
+}
+
+.tp-tax-sim-box {
+    margin-top: 0.75rem;
+    padding: 0.85rem 0.9rem;
+    border-radius: 0.625rem;
+    background-color: var(--tp-white);
+    border: 1px dashed rgba(214, 163, 41, 0.72);
+}
+
+.tp-tax-sim-price {
+    font-family: var(--tp-font-editorial);
+    font-weight: 700;
+    color: var(--tp-text-secondary);
+    font-variant-numeric: tabular-nums;
+}
+
+.tp-sim-caption {
+    font-size: 0.74rem;
+    line-height: 1.45;
+    color: var(--tp-text-muted);
+}
+
+.tp-detail-grid-label {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--tp-text-muted);
+    margin-bottom: 0.2rem;
+}
+
+.tp-detail-grid-value {
+    font-size: 0.96rem;
+    font-weight: 600;
+    color: var(--tp-navy);
+}
+
+/* ==========================================================================
+   Financial Workspace — Dynamic Dashboard Visualizations (M08) & Reports (M09)
+   ========================================================================== */
+
+.tp-kpi-hero {
+    font-family: var(--tp-font-editorial);
+    font-weight: 700;
+    font-size: clamp(2.15rem, 4.2vw, 3.15rem);
+    color: var(--tp-navy);
+    letter-spacing: -0.025em;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.08;
+    word-break: break-word;
+}
+
+.tp-progress-track {
+    height: 10px;
+    border-radius: 999px;
+    background-color: #E2E8F0;
+    overflow: hidden;
+    flex: 1;
+}
+
+.tp-progress-fill {
+    height: 100%;
+    border-radius: 999px;
+    background-color: var(--tp-navy);
+    transition: width 0.25s ease;
+}
+
+.tp-stacked-bar {
+    display: flex;
+    width: 100%;
+    height: 44px;
+    border-radius: 0.55rem;
+    overflow: hidden;
+    background-color: #E2E8F0;
+}
+
+.tp-stacked-segment {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.82rem;
+    font-weight: 700;
+    white-space: nowrap;
+    overflow: hidden;
+    padding: 0 0.35rem;
+}
+
+.tp-stacked-modal {
+    background-color: var(--tp-navy);
+    color: var(--tp-white);
+}
+
+.tp-stacked-procurement {
+    background-color: var(--tp-mustard);
+    color: var(--tp-white);
+}
+
+.tp-stacked-operational {
+    background-color: #D5DCE5;
+    color: var(--tp-navy);
+}
+
+.tp-legend-swatch {
+    width: 12px;
+    height: 12px;
+    border-radius: 3px;
+    display: inline-block;
+    flex-shrink: 0;
+}
+
+.tp-cat-bar-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+}
+
+.tp-cat-bar-row {
+    display: grid;
+    grid-template-columns: minmax(90px, 130px) 1fr auto;
+    align-items: center;
+    gap: 0.85rem;
+    font-size: 0.88rem;
+}
+
+@media (max-width: 575.98px) {
+    .tp-cat-bar-row {
+        grid-template-columns: minmax(82px, 108px) 1fr auto;
+        gap: 0.55rem;
+        font-size: 0.82rem;
+    }
+}
+
+.tp-cat-bar-track {
+    height: 11px;
+    border-radius: 999px;
+    background-color: transparent;
+    overflow: hidden;
+}
+
+.tp-cat-bar-fill {
+    height: 100%;
+    border-radius: 999px;
+    background-color: var(--tp-navy);
+    min-width: 6px;
+}
+
+.tp-link-mustard {
+    color: #B98718;
+    font-weight: 700;
+    font-size: 0.9rem;
+    text-decoration: none;
+    border-bottom: 2px solid var(--tp-mustard);
+    padding-bottom: 1px;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.tp-link-mustard:hover,
+.tp-link-mustard:focus-visible {
+    color: var(--tp-navy);
+    border-bottom-color: var(--tp-navy);
+}
+
+.tp-eye-action {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 0.45rem;
+    color: var(--tp-navy);
+    text-decoration: none;
+    transition: background-color 0.15s ease;
+}
+
+.tp-eye-action:hover,
+.tp-eye-action:focus-visible {
+    background-color: var(--tp-surface-subtle);
+    color: var(--tp-navy-dark);
+}
+
+.tp-report-selection-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 0.85rem 1rem;
+    margin-bottom: 1rem;
+    background-color: var(--tp-surface-subtle);
+    border: 1px solid var(--tp-border);
+    border-radius: 0.625rem;
+}
+
+.tp-report-checkbox {
+    width: 1.1rem;
+    height: 1.1rem;
+    cursor: pointer;
+    border-color: var(--tp-border-strong);
+}
+
+.tp-report-checkbox:checked {
+    background-color: var(--tp-navy);
+    border-color: var(--tp-navy);
+}
+
+/* ==========================================================================
+   Login Page — Animated Grainy Fluid Mesh Gradient & Centered White Card
+   Palette: Primary Navy (#142B4F), Accent Mustard (#D6A329) + Supporting Tones
+   ========================================================================== */
+
+.tp-login-body {
+    min-height: 100vh;
+    background-color: #101E37;
+    position: relative;
+    overflow-x: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem 1rem 4rem;
+}
+
+/* Layer 1: Base Navy Canvas */
+.tp-login-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    overflow: hidden;
+    pointer-events: none;
+    background:
+        radial-gradient(120% 95% at 15% 15%, rgba(54, 94, 146, 0.34) 0%, transparent 60%),
+        radial-gradient(100% 90% at 88% 82%, rgba(186, 138, 54, 0.24) 0%, transparent 62%),
+        linear-gradient(135deg, #101E37 0%, #142B4F 52%, #101E37 100%);
+}
+
+/* Layer 2: Fluid Mesh Gradient Stage (Single GPU Composite Blur) */
+.tp-mesh-stage {
+    position: absolute;
+    inset: -16%;
+    z-index: 0;
+    filter: blur(50px) saturate(1.1);
+    transform: translateZ(0);
+    pointer-events: none;
+}
+
+.tp-mesh-layer {
+    position: absolute;
+    will-change: transform, opacity;
+    pointer-events: none;
+}
+
+/* Layer 2.1 — Soft Blue (#365E92) & Light Blue (#8CABC9) — 8s */
+.tp-mesh-layer-1 {
+    width: 72vw;
+    height: 64vh;
+    min-width: 440px;
+    min-height: 380px;
+    top: -12%;
+    left: -10%;
+    background:
+        radial-gradient(64% 48% at 38% 42%, rgba(140, 171, 201, 0.78) 0%, rgba(54, 94, 146, 0.62) 44%, transparent 74%),
+        radial-gradient(50% 58% at 68% 60%, rgba(88, 110, 159, 0.48) 0%, transparent 70%);
+    animation: tpMeshFlow1 8s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+}
+
+/* Layer 2.2 — Mustard (#D6A329) & Soft Gold (#E6B95A) — 9s */
+.tp-mesh-layer-2 {
+    width: 68vw;
+    height: 62vh;
+    min-width: 420px;
+    min-height: 360px;
+    right: -12%;
+    bottom: -10%;
+    background:
+        radial-gradient(58% 46% at 54% 48%, rgba(230, 185, 90, 0.82) 0%, rgba(214, 163, 41, 0.58) 42%, transparent 72%),
+        radial-gradient(48% 54% at 30% 62%, rgba(186, 138, 54, 0.46) 0%, transparent 68%);
+    animation: tpMeshFlow2 9s cubic-bezier(0.42, 0.08, 0.58, 0.92) infinite;
+    animation-delay: -1.8s;
+}
+
+/* Layer 2.3 — Muted Blue (#586E9F) & Light Blue (#8CABC9) — 7s */
+.tp-mesh-layer-3 {
+    width: 64vw;
+    height: 58vh;
+    min-width: 390px;
+    min-height: 340px;
+    top: 20%;
+    right: -4%;
+    background:
+        radial-gradient(66% 44% at 52% 46%, rgba(140, 171, 201, 0.62) 0%, rgba(88, 110, 159, 0.58) 46%, transparent 74%),
+        radial-gradient(44% 52% at 34% 66%, rgba(54, 94, 146, 0.44) 0%, transparent 70%);
+    animation: tpMeshFlow3 7s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+    animation-delay: -2.4s;
+}
+
+/* Layer 2.4 — Muted Gold (#BA8A36) & Mustard (#D6A329) — 10s */
+.tp-mesh-layer-4 {
+    width: 62vw;
+    height: 56vh;
+    min-width: 380px;
+    min-height: 320px;
+    bottom: -6%;
+    left: -8%;
+    background:
+        radial-gradient(56% 48% at 46% 52%, rgba(214, 163, 41, 0.66) 0%, rgba(186, 138, 54, 0.52) 44%, transparent 72%),
+        radial-gradient(48% 42% at 72% 38%, rgba(230, 185, 90, 0.42) 0%, transparent 68%);
+    animation: tpMeshFlow4 10s cubic-bezier(0.4, 0.08, 0.6, 0.92) infinite;
+    animation-delay: -4.1s;
+}
+
+/* Layer 2.5 — Deep Navy (#101E37) & Primary Navy (#142B4F) Depth Veil — 11s */
+.tp-mesh-layer-5 {
+    width: 66vw;
+    height: 60vh;
+    min-width: 400px;
+    min-height: 340px;
+    top: 16%;
+    left: 18%;
+    background:
+        radial-gradient(60% 50% at 50% 50%, rgba(16, 30, 55, 0.78) 0%, rgba(20, 43, 79, 0.48) 50%, transparent 76%);
+    animation: tpMeshFlow5 11s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+    animation-delay: -3.2s;
+}
+
+/* Layer 3: Organic Procedural Grain Texture Overlay (Static Canvas 2D) */
+.tp-login-grain {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    display: block;
+    pointer-events: none;
+    mix-blend-mode: soft-light;
+    opacity: 0.58;
+}
+
+/* Layer 4: Static White Login Card */
+.tp-login-card {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 440px;
+    background-color: var(--tp-white);
+    border-radius: 1rem;
+    padding: 2.25rem 2rem 1.75rem;
+    box-shadow: 0 24px 60px rgba(8, 18, 36, 0.42);
+}
+
+@media (max-width: 575.98px) {
+    .tp-login-card {
+        padding: 1.75rem 1.35rem 1.5rem;
+        border-radius: 0.875rem;
+    }
+}
+
+.tp-login-logo {
+    width: 100%;
+    max-width: 285px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.tp-password-toggle {
+    border-color: var(--tp-border-strong);
+    color: var(--tp-text-muted);
+    background-color: var(--tp-white);
+}
+
+.tp-password-toggle:hover,
+.tp-password-toggle:focus-visible {
+    color: var(--tp-navy);
+    background-color: var(--tp-surface-subtle);
+    border-color: var(--tp-navy);
+}
+
+/* Unobtrusive Accessibility Pause / Resume Motion Control */
+.tp-motion-toggle {
+    position: fixed;
+    right: 1rem;
+    bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
+    z-index: 3;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.42rem;
+    padding: 0.42rem 0.78rem;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    background-color: rgba(16, 30, 55, 0.58);
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 0.76rem;
+    font-weight: 600;
+    backdrop-filter: blur(8px);
+    cursor: pointer;
+    transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+}
+
+.tp-motion-toggle:hover,
+.tp-motion-toggle:focus-visible {
+    background-color: rgba(16, 30, 55, 0.84);
+    border-color: rgba(214, 163, 41, 0.75);
+    color: var(--tp-white);
+    outline: none;
+    box-shadow: 0 0 0 0.18rem rgba(214, 163, 41, 0.35);
+}
+
+/* Seamless Closed-Loop Organic Fluid Motion Keyframes (0% === 100%) */
+@keyframes tpMeshFlow1 {
+    0% {
+        transform: translate3d(0%, 0%, 0) rotate(0deg) scale(1, 1);
+        opacity: 0.86;
+    }
+    25% {
+        transform: translate3d(24%, 14%, 0) rotate(16deg) scale(1.14, 0.94);
+        opacity: 0.96;
+    }
+    50% {
+        transform: translate3d(38%, 32%, 0) rotate(32deg) scale(0.96, 1.16);
+        opacity: 0.82;
+    }
+    75% {
+        transform: translate3d(14%, 22%, 0) rotate(12deg) scale(1.1, 1.04);
+        opacity: 0.94;
+    }
+    100% {
+        transform: translate3d(0%, 0%, 0) rotate(0deg) scale(1, 1);
+        opacity: 0.86;
+    }
+}
+
+@keyframes tpMeshFlow2 {
+    0% {
+        transform: translate3d(0%, 0%, 0) rotate(0deg) scale(1, 1);
+        opacity: 0.84;
+    }
+    25% {
+        transform: translate3d(-26%, -18%, 0) rotate(-18deg) scale(1.16, 0.92);
+        opacity: 0.96;
+    }
+    50% {
+        transform: translate3d(-40%, -34%, 0) rotate(-34deg) scale(1.02, 1.18);
+        opacity: 0.78;
+    }
+    75% {
+        transform: translate3d(-16%, -24%, 0) rotate(-14deg) scale(1.12, 1.02);
+        opacity: 0.92;
+    }
+    100% {
+        transform: translate3d(0%, 0%, 0) rotate(0deg) scale(1, 1);
+        opacity: 0.84;
+    }
+}
+
+@keyframes tpMeshFlow3 {
+    0% {
+        transform: translate3d(0%, 0%, 0) rotate(0deg) scale(1, 1);
+        opacity: 0.78;
+    }
+    33% {
+        transform: translate3d(-32%, 18%, 0) rotate(22deg) scale(1.18, 0.92);
+        opacity: 0.94;
+    }
+    66% {
+        transform: translate3d(-18%, -22%, 0) rotate(-16deg) scale(0.94, 1.16);
+        opacity: 0.84;
+    }
+    100% {
+        transform: translate3d(0%, 0%, 0) rotate(0deg) scale(1, 1);
+        opacity: 0.78;
+    }
+}
+
+@keyframes tpMeshFlow4 {
+    0% {
+        transform: translate3d(0%, 0%, 0) rotate(0deg) scale(1, 1);
+        opacity: 0.76;
+    }
+    25% {
+        transform: translate3d(28%, -22%, 0) rotate(18deg) scale(1.12, 1.08);
+        opacity: 0.92;
+    }
+    50% {
+        transform: translate3d(44%, -10%, 0) rotate(36deg) scale(0.95, 1.15);
+        opacity: 0.8;
+    }
+    75% {
+        transform: translate3d(18%, -30%, 0) rotate(14deg) scale(1.16, 0.94);
+        opacity: 0.88;
+    }
+    100% {
+        transform: translate3d(0%, 0%, 0) rotate(0deg) scale(1, 1);
+        opacity: 0.76;
+    }
+}
+
+@keyframes tpMeshFlow5 {
+    0% {
+        transform: translate3d(0%, 0%, 0) rotate(0deg) scale(1, 1);
+        opacity: 0.88;
+    }
+    33% {
+        transform: translate3d(-18%, 16%, 0) rotate(-16deg) scale(1.14, 0.94);
+        opacity: 0.74;
+    }
+    66% {
+        transform: translate3d(20%, -14%, 0) rotate(20deg) scale(0.94, 1.14);
+        opacity: 0.86;
+    }
+    100% {
+        transform: translate3d(0%, 0%, 0) rotate(0deg) scale(1, 1);
+        opacity: 0.88;
+    }
+}
+
+/* Manual Pause State */
+.tp-login-body.is-motion-paused .tp-mesh-layer {
+    animation-play-state: paused !important;
+}
+
+/* Reduced Motion Accessibility: Freeze Fluid Gradients, Preserve Static Mesh & Grain */
+@media (prefers-reduced-motion: reduce) {
+    .tp-mesh-layer {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .tp-mesh-layer-1 {
+        transform: translate3d(12%, 8%, 0) rotate(10deg) scale(1.06, 0.98);
+    }
+
+    .tp-mesh-layer-2 {
+        transform: translate3d(-14%, -10%, 0) rotate(-12deg) scale(1.08, 0.96);
+    }
+
+    .tp-mesh-layer-3 {
+        transform: translate3d(-16%, 6%, 0) rotate(12deg) scale(1.04, 0.98);
+    }
+
+    .tp-mesh-layer-4 {
+        transform: translate3d(14%, -12%, 0) rotate(10deg) scale(1.05, 1.02);
+    }
+}

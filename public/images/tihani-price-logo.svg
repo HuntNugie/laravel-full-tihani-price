@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 76" fill="none" role="img" aria-label="TIHANI PRICE — Product Costing, Pricing &amp; Tax Estimation">
+  <!-- Geometric Percentage Mark -->
+  <g transform="translate(4, 10) scale(1.18)">
+    <path d="M11 8H16V14.5H22.5V19.5H16V26H11V19.5H4.5V14.5H11V8Z" fill="#142B4F"/>
+    <polygon points="34.2,6 41.2,6 15.8,42 8.8,42" fill="#D6A329"/>
+    <circle cx="35.5" cy="34" r="6.5" stroke="#142B4F" stroke-width="4.8"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="72" y="40" fill="#142B4F" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="34" font-weight="800" letter-spacing="0.025em">TIHANI PRICE</text>
+  <!-- Tagline -->
+  <text x="73" y="61" fill="#142B4F" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.8" font-weight="500" letter-spacing="0.01em" opacity="0.88">Product Costing, Pricing &amp; Tax Estimation</text>
+</svg>

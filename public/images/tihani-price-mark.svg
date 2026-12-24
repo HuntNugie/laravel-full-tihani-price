@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" role="img" aria-label="TIHANI PRICE Mark">
+  <!-- Geometric Plus (+) Top Left in Navy #142B4F -->
+  <path d="M11 8H16V14.5H22.5V19.5H16V26H11V19.5H4.5V14.5H11V8Z" fill="#142B4F"/>
+  <!-- Rising Diagonal Slash (/) in Mustard #D6A329 -->
+  <polygon points="34.2,6 41.2,6 15.8,42 8.8,42" fill="#D6A329"/>
+  <!-- Hollow Circle (o) Bottom Right in Navy #142B4F -->
+  <circle cx="35.5" cy="34" r="6.5" stroke="#142B4F" stroke-width="4.8"/>
+</svg>
